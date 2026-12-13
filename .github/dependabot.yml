@@ -1,4 +1,4 @@
-# Hardened Dependabot configuration: 7-day cooldown against day-0 supply-chain worms
+# Hardened Dependabot configuration: 10-day cooldown against day-0 supply-chain worms
 # (e.g., Shai-Hulud / Axios / LiteLLM), manual review only (zero auto-merge).
 version: 2
 updates:
@@ -10,7 +10,7 @@ updates:
       time: "06:00"
       timezone: "Europe/London"
     cooldown:
-      default-days: 7
+      default-days: 10
     open-pull-requests-limit: 5
   - package-ecosystem: "npm"
     directory: "/client"
@@ -20,5 +20,5 @@ updates:
       time: "06:00"
       timezone: "Europe/London"
     cooldown:
-      default-days: 7
+      default-days: 10
     open-pull-requests-limit: 5
